@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anna George</title>
+<meta name="claude:search" content="A personal academic website for a mechanical engineering PhD student who builds autonomous surface and underwater robots for coral reef monitoring. Visitors read an about section with a portrait, research project cards, earlier design projects, an education and experience timeline, life outside the lab and contact details. It opens on an illustrated reef scene with robots, coral and a sea turtle, in teal, coral pink and sunny yellow. Also called a portfolio, researcher homepage or GitHub Pages site.">
+<meta name="description" content="Anna George, PhD student in Mechanical Engineering at the University of Delaware, building autonomous marine robots for coral reef monitoring.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fredoka:wght@500;600&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero" id="top">
+  <nav class="nav" id="nav">
+    <a class="me" href="#top">Anna George</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#path">Path</a></li>
+      <li><a href="#life">Beyond the lab</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="hero-text">
+    <span class="hi">Hi, I'm Anna!</span>
+    <h1>I build robots that help look after coral reefs.</h1>
+    <p class="lede">I'm a PhD student in Mechanical Engineering at the University of Delaware, working on teams of autonomous surface and underwater vehicles in the Center for Autonomous and Robotic Systems with Dr. Herbert Tanner.</p>
+    <div class="btns">
+      <a class="btn solid" href="#research">See my research</a>
+      <a class="btn ghost" href="#contact">Say hello</a>
+    </div>
+  </div>
+
+  <!-- Reef scene: edit colours here; everything is drawn in code, no image files needed -->
+  <svg class="scene" viewBox="0 0 1200 440" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A sunlit reef with a robot boat on the surface, two yellow underwater robots, coral, fish and a sea turtle">
+    <defs>
+      <linearGradient id="ray" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".28"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+      <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3dfb8"/><stop offset="1" stop-color="#d9bc8c"/></linearGradient>
+      <g id="fish"><path d="M0 0 C10 -9 26 -9 34 0 C26 9 10 9 0 0Z" fill="#f6c548"/><path d="M34 0 L46 -8 L44 0 L46 8Z" fill="#f6c548"/><circle cx="9" cy="-1.5" r="2" fill="#1c2a31"/></g>
+      <g id="auv">
+        <rect x="0" y="-16" width="128" height="32" rx="16" fill="#f6c548"/>
+        <rect x="0" y="-16" width="128" height="12" rx="6" fill="#fff" opacity=".28"/>
+        <path d="M112 -16 L134 -30 L136 -16Z M112 16 L134 30 L136 16Z" fill="#e2654c"/>
+        <rect x="136" y="-6" width="8" height="12" rx="3" fill="#1c2a31"/>
+        <circle cx="22" cy="0" r="7" fill="#0f5c6e"/><circle cx="20" cy="-2" r="2.4" fill="#bff1f3"/>
+        <rect x="54" y="-24" width="20" height="10" rx="4" fill="#e2654c"/>
+      </g>
+    </defs>
+
+    <!-- light rays -->
+    <polygon points="140,0 230,0 420,440 260,440" fill="url(#ray)"/>
+    <polygon points="520,0 580,0 700,440 590,440" fill="url(#ray)"/>
+    <polygon points="900,0 990,0 1130,440 980,440" fill="url(#ray)"/>
+
+    <!-- surface boat (ASV) -->
+    <g transform="translate(820 34)">
+      <path d="M-70 0 Q0 -6 70 0" stroke="#e8fbfb" stroke-width="3" fill="none" opacity=".7"/>
+      <path d="M-58 -4 L58 -4 L46 12 L-46 12Z" fill="#ffffff"/>
+      <path d="M-58 -4 L58 -4 L54 2 L-54 2Z" fill="#e2654c"/>
+      <rect x="-22" y="-26" width="44" height="22" rx="6" fill="#fff"/>
+      <rect x="-14" y="-21" width="28" height="9" rx="3" fill="#0f5c6e"/>
+      <line x1="0" y1="-26" x2="0" y2="-50" stroke="#fff" stroke-width="3"/>
+      <circle cx="0" cy="-53" r="5" fill="#f6c548"/>
+    </g>
+    <text x="890" y="78" font-family="Caveat, cursive" font-size="24" fill="#fff6c9">surface vehicle</text>
+
+    <!-- acoustic pings between the team -->
+    <path d="M820 50 C760 120 600 150 470 190" stroke="#fff6c9" stroke-width="2.5" stroke-dasharray="3 9" stroke-linecap="round" fill="none" opacity=".8"/>
+    <path d="M820 50 C820 140 790 200 760 248" stroke="#fff6c9" stroke-width="2.5" stroke-dasharray="3 9" stroke-linecap="round" fill="none" opacity=".8"/>
+
+    <!-- underwater robots (AUVs) -->
+    <use href="#auv" transform="translate(330 196) rotate(-4)"/>
+    <use href="#auv" transform="translate(690 254) scale(.78)"/>
+    <text x="322" y="252" font-family="Caveat, cursive" font-size="24" fill="#fff6c9">underwater robots</text>
+
+    <!-- fish and turtle -->
+    <use href="#fish" transform="translate(150 150)"/>
+    <use href="#fish" transform="translate(196 172) scale(.7)"/>
+    <use href="#fish" transform="translate(1040 190) scale(-.8 .8)"/>
+    <g transform="translate(980 290) rotate(-8)">
+      <ellipse cx="0" cy="0" rx="46" ry="28" fill="#5a9a7a"/>
+      <path d="M-30 -10 Q0 -30 30 -10 M-34 8 Q0 -6 34 8 M0 -27 L0 27" stroke="#3f7a5d" stroke-width="3" fill="none"/>
+      <circle cx="-56" cy="-4" r="14" fill="#8cc4a2"/><circle cx="-61" cy="-8" r="2.6" fill="#1c2a31"/>
+      <path d="M-24 22 Q-40 46 -14 40Z M24 22 Q36 44 44 30Z M-22 -24 Q-42 -46 -12 -36Z" fill="#8cc4a2"/>
+    </g>
+
+    <!-- bubbles -->
+    <g fill="none" stroke="#e8fbfb" stroke-width="2">
+      <circle class="bub" cx="300" cy="330" r="6"/><circle class="bub" cx="312" cy="360" r="4"/>
+      <circle class="bub" cx="640" cy="340" r="5"/><circle class="bub" cx="1080" cy="320" r="7"/>
+      <circle class="bub" cx="1092" cy="356" r="4"/><circle class="bub" cx="80" cy="350" r="5"/>
+    </g>
+
+    <!-- seafloor -->
+    <path d="M0 380 Q150 350 320 372 T640 368 T960 374 T1200 362 L1200 440 L0 440Z" fill="url(#sand)"/>
+
+    <!-- coral -->
+    <g stroke-linecap="round" fill="none">
+      <path d="M110 384 L110 320 M110 350 L82 318 M110 340 L138 300 M124 322 L148 318 M82 318 L70 296" stroke="#e2654c" stroke-width="11"/>
+      <path d="M520 376 L520 330 M520 350 L500 322 M520 342 L544 316" stroke="#f58d76" stroke-width="9"/>
+      <path d="M1150 372 L1150 300 M1150 330 L1124 304 M1150 322 L1176 290" stroke="#e2654c" stroke-width="11"/>
+      <path d="M232 384 Q226 330 240 300 M250 384 Q256 336 246 310 M268 384 Q262 344 278 320" stroke="#3f8f75" stroke-width="6"/>
+      <path d="M860 380 Q852 330 868 300 M878 380 Q884 338 874 312" stroke="#3f8f75" stroke-width="6"/>
+    </g>
+    <path d="M380 386 A44 34 0 0 1 468 386Z" fill="#f6c548"/>
+    <path d="M392 380 Q404 362 416 380 Q428 362 440 380 Q452 364 460 380" stroke="#d9a72c" stroke-width="3" fill="none"/>
+    <path d="M940 384 A34 26 0 0 1 1008 384Z" fill="#f8c7b8"/>
+    <circle cx="660" cy="378" r="16" fill="#c97bb6"/><circle cx="684" cy="382" r="12" fill="#e29bd0"/>
+  </svg>
+</header>
+
+<main>
+<section class="band" id="about">
+  <div class="wrap about">
+    <div>
+      <span class="note">log entry: who I am</span>
+      <h2>Robots, reefs and making things</h2>
+      <p>I'm a first-year PhD student in Mechanical Engineering at the University of Delaware. I study autonomous surface and underwater vehicles (ASVs and AUVs), and how a team of them can share the work of monitoring coral reef health.</p>
+      <p>Before Delaware, I earned my B.S. (summa cum laude) and M.S. in Mechanical Engineering, on the Dynamic Systems and Controls track, at the University of Pittsburgh. I'm a scuba diver too, and one of my projects teaches a robot to guide a diver safely back to the surface.</p>
+      <div class="chips">
+        <span class="chip">Coral reef monitoring</span>
+        <span class="chip">ASVs and AUVs</span>
+        <span class="chip">Heterogeneous robot teams</span>
+        <span class="chip">Multi-robot area coverage</span>
+        <span class="chip">Underwater human-robot interaction</span>
+      </div>
+    </div>
+    <div class="card taped">
+      <!-- Your photo. To swap it later, replace anna.jpg with another picture of the same name. -->
+      <img class="portrait" src="anna.jpg" alt="Anna George smiling outdoors" width="720" height="823">
+      <ul class="facts">
+        <li><b>Now</b><span>PhD student, Mechanical Engineering, University of Delaware</span></li>
+        <li><b>Lab</b><span>Center for Autonomous and Robotic Systems</span></li>
+        <li><b>Advisor</b><span>Dr. Herbert Tanner</span></li>
+        <li><b>Funding</b><span>Helwig Fellowship</span></li>
+        <li><b>Also</b><span>Teaching assistant, Materials Engineering</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band research" id="research">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="note">current dives</span><h2>Research</h2></div>
+      <p>Everything here is done with Dr. Herbert Tanner at the Center for Autonomous and Robotic Systems.</p>
+    </div>
+    <div class="grid3">
+      <article class="card taped proj">
+        <span class="pill y">In progress</span>
+        <!-- After Florida: put an underwater photo next to index.html (for example aqua-dive.jpg) and remove the comment marks around the next line.
+        <img class="shot" src="aqua-dive.jpg" alt="Anna diving with the AQUA2 robot">
+        -->
+        <h3>AQUA2 robot diver ascent guide</h3>
+        <div class="meta">Fall 2026 to Winter 2027 · with Capt. Michael Birns</div>
+        <p>Teaching the AQUA2 amphibious robot to bring a diver home. It tracks the diver's depth and dive time, and at the end of the dive, or if the diver signals distress, it leads them back to the start while keeping the ascent within safe limits, including a planned safety stop.</p>
+        <p>AQUA2 can't hover, so it talks with motion: circling to hold a stop, climbing steadily to ascend, and checking that the diver is following. A ROS 2 prototype and simulator come first, then pool tests and supervised trials at Blue Grotto, Florida.</p>
+      </article>
+      <article class="card taped proj">
+        <span class="pill">Review paper, in preparation</span>
+        <h3>Mothership and passenger robot teams</h3>
+        <div class="meta">Heterogeneous robot hierarchies</div>
+        <p>A review of robot teams where one hub vehicle, the mothership, carries, launches, coordinates or supports smaller passenger robots across air, land and sea.</p>
+        <p>It began as a bibliography assignment for Mobile Robotics and grew into a full review, with drafted sections on control and coordination and on communications.</p>
+      </article>
+      <article class="card taped proj">
+        <span class="pill c">Early stage</span>
+        <h3>Robot teams that elect their leader</h3>
+        <div class="meta">Governance-inspired multi-robot hierarchies</div>
+        <p>What if a robot team organized itself the way people govern? This spinoff borrows ideas like federalism, an elected council leader and separation of powers.</p>
+        <p>Any robot can stand as coordinator, and the team elects one by a score of battery level, sensing quality, proximity and past performance, so it can keep working if its leader is lost. I'm testing how elections hold up as communication gets lossy.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="projects">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="note">earlier logbook pages</span><h2>Things I've built</h2></div>
+      <p>Design projects from my time at the University of Pittsburgh.</p>
+    </div>
+    <div class="mini">
+      <article>
+        <h3>Zero motion blur camera rig</h3>
+        <div class="meta">Senior design, 2024 · sponsored by Carnegie Robotics</div>
+        <p>A rotating rig that keeps a thermal camera locked on passing train wheels, so bearing temperatures can be read without blur. My Arduino program times the turn from train speed, car length and distance to the track.</p>
+      </article>
+      <article>
+        <h3>Energy resilience for the 911th Airlift Wing</h3>
+        <div class="meta">Innovating for Public Impact, 2025</div>
+        <p>I ran 31 of the team's 78 interviews with military personnel, energy experts and engineers, and we presented a plan for uninterrupted operations to the Wing's leadership.</p>
+      </article>
+      <article>
+        <h3>Electrode placement for physical therapy</h3>
+        <div class="meta">Art of Making, 2022 · 2nd place</div>
+        <p>A template and flexible cuff, under $2 to make, that helps patients place e-stim electrodes right the first time. Shaped by 10 interviews, 21 surveys and 30 user tests.</p>
+      </article>
+      <article>
+        <h3>Automatic pet feeder</h3>
+        <div class="meta">Mechatronics, 2025</div>
+        <p>Sensors watch the food and water levels, a valve refills the water bowl, and an LCD with buttons sets the feeding schedule and warns when a reservoir runs low.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="path" style="padding-top:0">
+  <div class="wrap path">
+    <div>
+      <span class="note">how I got here</span>
+      <h2>Education</h2>
+      <ul class="tl">
+        <li><span class="yr">2026 to now</span><strong>PhD, Mechanical Engineering</strong><span>University of Delaware · Helwig Fellowship</span></li>
+        <li><span class="yr">2026</span><strong>M.S., Mechanical Engineering</strong><span>University of Pittsburgh · Dynamic Systems and Controls · Swanson School Deans Scholar</span></li>
+        <li><span class="yr">2025</span><strong>B.S., Mechanical Engineering, summa cum laude</strong><span>University of Pittsburgh · Innovation, Product Design and Entrepreneurship certificate</span></li>
+      </ul>
+      <div class="skills">
+        <span class="note">tools I reach for</span>
+        <div class="chips">
+          <span class="chip">ROS 2</span><span class="chip">Python</span><span class="chip">MATLAB</span><span class="chip">C</span><span class="chip">SolidWorks</span><span class="chip">Arduino</span><span class="chip">Raspberry Pi</span><span class="chip">HTML/CSS</span>
+        </div>
+      </div>
+    </div>
+    <div>
+      <span class="note">where I've worked</span>
+      <h2>Experience</h2>
+      <ul class="tl">
+        <li><span class="yr">2026</span><strong>Teaching assistant, Materials Engineering</strong><span>University of Delaware</span></li>
+        <li><span class="yr">2026</span><strong>Lab assistant, Vibrant Media Lab</strong><span>Built an enclosed viewer for analog 3D photograph slides</span></li>
+        <li><span class="yr">2024</span><strong>R&amp;D engineering intern, Superior Tube (AMETEK)</strong><span>Rebuilt heart valve tube inspection software in Python and designed a motorized auto-leveling stage</span></li>
+        <li><span class="yr">2023</span><strong>Teaching assistant, Statics and Mechanics of Materials 1</strong><span>University of Pittsburgh</span></li>
+        <li><span class="yr">2023</span><strong>Engineering intern, Matthews International</strong><span>Prototype PLC line, printer stand design, and a sand 3D printer nesting program</span></li>
+        <li><span class="yr">2022</span><strong>Engineering intern, PennDOT</strong><span>Roadway condition surveys with ArcGIS</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band life" id="life">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="note">off the clock</span><h2>Beyond the lab</h2></div>
+    </div>
+    <div class="grid3">
+      <div class="card"><h3>In the water</h3><p>I'm a scuba diver, with Scuba 1 and 2 under my belt, and I decorated my dive logbook cover with cut vinyl. I'm even drafting my own 7mm wetsuit sewing pattern.</p></div>
+      <div class="card"><h3>Making things</h3><p>Painting, Cricut crafting, 3D printing and creative writing. If it can be designed, cut, printed or sewn, I probably want to try it.</p></div>
+      <div class="card"><h3>Community</h3><p>Graphic designer for the Society of Women Engineers, former president of Phi Sigma Rho, and an alum of FIRST Robotics Team 433, the Firebirds, where I was a drive coach and mentor.</p></div>
+      <div class="card"><h3>Lernen</h3><p>I'm learning German, one conversation at a time.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <span class="note">surface interval</span>
+    <h2>Let's talk reefs and robots</h2>
+    <p>I'm always happy to hear from people working on marine robotics, robot teams or diving with robots.</p>
+    <div class="btns" style="justify-content:center">
+      <a class="btn solid" href="mailto:georgeam@udel.edu">georgeam@udel.edu</a>
+      <!-- Add more links here, for example:
+      <a class="btn solid" href="https://github.com/YOUR-USERNAME">GitHub</a>
+      <a class="btn solid" href="https://www.linkedin.com/in/YOUR-PROFILE">LinkedIn</a>
+      <a class="btn solid" href="AnnaGeorge_CV.pdf">CV (PDF)</a> -->
+    </div>
+    <p class="addr">Center for Autonomous and Robotic Systems · University of Delaware · Newark, Delaware</p>
+  </div>
+</section>
+</main>
+
+<footer>© 2026 Anna George</footer>
+
+<script>
+{
+  const nav = document.getElementById('nav');
+  const onScroll = () => nav.classList.toggle('stuck', window.scrollY > 80);
+  window.addEventListener('scroll', onScroll, {passive: true});
+  onScroll();
+}
+</script>
+</body>
+</html>
