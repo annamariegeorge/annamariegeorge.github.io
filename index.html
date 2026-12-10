@@ -4,284 +4,260 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Anna George</title>
-<meta name="claude:search" content="A personal academic website for a mechanical engineering PhD student who builds autonomous surface and underwater robots for coral reef monitoring. Visitors read an about section with a portrait, research project cards, earlier design projects, an education and experience timeline, life outside the lab and contact details. It opens on an illustrated reef scene with robots, coral and a sea turtle, in teal, coral pink and sunny yellow. Also called a portfolio, researcher homepage or GitHub Pages site.">
+<meta name="claude:search" content="A personal academic website for a mechanical engineering PhD student who builds autonomous surface and underwater robots for coral reef monitoring. Visitors read an introduction with a portrait, research projects with small icons, earlier design projects as cards, education and experience, life outside the lab and contact details. It opens on an illustrated blue-to-green water column with a surface vessel and an underwater robot linked by sound, a fish school and a pink and green reef, with serif headings and a coral pink accent. Also called a portfolio, researcher homepage or GitHub Pages site.">
 <meta name="description" content="Anna George, PhD student in Mechanical Engineering at the University of Delaware, building autonomous marine robots for coral reef monitoring.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fredoka:wght@500;600&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header class="hero" id="top">
-  <nav class="nav" id="nav">
+<header class="top">
+  <div class="wrap">
     <a class="me" href="#top">Anna George</a>
-    <ul>
-      <li><a href="#about">About</a></li>
-      <li><a href="#research">Research</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#path">Path</a></li>
-      <li><a href="#life">Beyond the lab</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </nav>
-
-  <div class="hero-text">
-    <span class="hi">Hi, I'm Anna!</span>
-    <h1>I build robots that help look after coral reefs.</h1>
-    <p class="lede">I'm a PhD student in Mechanical Engineering at the University of Delaware, working on teams of autonomous surface and underwater vehicles in the Center for Autonomous and Robotic Systems with Dr. Herbert Tanner.</p>
-    <div class="btns">
-      <a class="btn solid" href="#research">See my research</a>
-      <a class="btn ghost" href="#contact">Say hello</a>
-    </div>
+    <nav aria-label="Sections">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#background">Background</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
   </div>
-
-  <!-- Reef scene: edit colours here; everything is drawn in code, no image files needed -->
-  <svg class="scene" viewBox="0 0 1200 440" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A sunlit reef with a robot boat on the surface, two yellow underwater robots, coral, fish and a sea turtle">
-    <defs>
-      <linearGradient id="ray" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".28"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-      <linearGradient id="sand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3dfb8"/><stop offset="1" stop-color="#d9bc8c"/></linearGradient>
-      <g id="fish"><path d="M0 0 C10 -9 26 -9 34 0 C26 9 10 9 0 0Z" fill="#f6c548"/><path d="M34 0 L46 -8 L44 0 L46 8Z" fill="#f6c548"/><circle cx="9" cy="-1.5" r="2" fill="#1c2a31"/></g>
-      <g id="auv">
-        <rect x="0" y="-16" width="128" height="32" rx="16" fill="#f6c548"/>
-        <rect x="0" y="-16" width="128" height="12" rx="6" fill="#fff" opacity=".28"/>
-        <path d="M112 -16 L134 -30 L136 -16Z M112 16 L134 30 L136 16Z" fill="#e2654c"/>
-        <rect x="136" y="-6" width="8" height="12" rx="3" fill="#1c2a31"/>
-        <circle cx="22" cy="0" r="7" fill="#0f5c6e"/><circle cx="20" cy="-2" r="2.4" fill="#bff1f3"/>
-        <rect x="54" y="-24" width="20" height="10" rx="4" fill="#e2654c"/>
-      </g>
-    </defs>
-
-    <!-- light rays -->
-    <polygon points="140,0 230,0 420,440 260,440" fill="url(#ray)"/>
-    <polygon points="520,0 580,0 700,440 590,440" fill="url(#ray)"/>
-    <polygon points="900,0 990,0 1130,440 980,440" fill="url(#ray)"/>
-
-    <!-- surface boat (ASV) -->
-    <g transform="translate(820 34)">
-      <path d="M-70 0 Q0 -6 70 0" stroke="#e8fbfb" stroke-width="3" fill="none" opacity=".7"/>
-      <path d="M-58 -4 L58 -4 L46 12 L-46 12Z" fill="#ffffff"/>
-      <path d="M-58 -4 L58 -4 L54 2 L-54 2Z" fill="#e2654c"/>
-      <rect x="-22" y="-26" width="44" height="22" rx="6" fill="#fff"/>
-      <rect x="-14" y="-21" width="28" height="9" rx="3" fill="#0f5c6e"/>
-      <line x1="0" y1="-26" x2="0" y2="-50" stroke="#fff" stroke-width="3"/>
-      <circle cx="0" cy="-53" r="5" fill="#f6c548"/>
-    </g>
-    <text x="890" y="78" font-family="Caveat, cursive" font-size="24" fill="#fff6c9">surface vehicle</text>
-
-    <!-- acoustic pings between the team -->
-    <path d="M820 50 C760 120 600 150 470 190" stroke="#fff6c9" stroke-width="2.5" stroke-dasharray="3 9" stroke-linecap="round" fill="none" opacity=".8"/>
-    <path d="M820 50 C820 140 790 200 760 248" stroke="#fff6c9" stroke-width="2.5" stroke-dasharray="3 9" stroke-linecap="round" fill="none" opacity=".8"/>
-
-    <!-- underwater robots (AUVs) -->
-    <use href="#auv" transform="translate(330 196) rotate(-4)"/>
-    <use href="#auv" transform="translate(690 254) scale(.78)"/>
-    <text x="322" y="252" font-family="Caveat, cursive" font-size="24" fill="#fff6c9">underwater robots</text>
-
-    <!-- fish and turtle -->
-    <use href="#fish" transform="translate(150 150)"/>
-    <use href="#fish" transform="translate(196 172) scale(.7)"/>
-    <use href="#fish" transform="translate(1040 190) scale(-.8 .8)"/>
-    <g transform="translate(980 290) rotate(-8)">
-      <ellipse cx="0" cy="0" rx="46" ry="28" fill="#5a9a7a"/>
-      <path d="M-30 -10 Q0 -30 30 -10 M-34 8 Q0 -6 34 8 M0 -27 L0 27" stroke="#3f7a5d" stroke-width="3" fill="none"/>
-      <circle cx="-56" cy="-4" r="14" fill="#8cc4a2"/><circle cx="-61" cy="-8" r="2.6" fill="#1c2a31"/>
-      <path d="M-24 22 Q-40 46 -14 40Z M24 22 Q36 44 44 30Z M-22 -24 Q-42 -46 -12 -36Z" fill="#8cc4a2"/>
-    </g>
-
-    <!-- bubbles -->
-    <g fill="none" stroke="#e8fbfb" stroke-width="2">
-      <circle class="bub" cx="300" cy="330" r="6"/><circle class="bub" cx="312" cy="360" r="4"/>
-      <circle class="bub" cx="640" cy="340" r="5"/><circle class="bub" cx="1080" cy="320" r="7"/>
-      <circle class="bub" cx="1092" cy="356" r="4"/><circle class="bub" cx="80" cy="350" r="5"/>
-    </g>
-
-    <!-- seafloor -->
-    <path d="M0 380 Q150 350 320 372 T640 368 T960 374 T1200 362 L1200 440 L0 440Z" fill="url(#sand)"/>
-
-    <!-- coral -->
-    <g stroke-linecap="round" fill="none">
-      <path d="M110 384 L110 320 M110 350 L82 318 M110 340 L138 300 M124 322 L148 318 M82 318 L70 296" stroke="#e2654c" stroke-width="11"/>
-      <path d="M520 376 L520 330 M520 350 L500 322 M520 342 L544 316" stroke="#f58d76" stroke-width="9"/>
-      <path d="M1150 372 L1150 300 M1150 330 L1124 304 M1150 322 L1176 290" stroke="#e2654c" stroke-width="11"/>
-      <path d="M232 384 Q226 330 240 300 M250 384 Q256 336 246 310 M268 384 Q262 344 278 320" stroke="#3f8f75" stroke-width="6"/>
-      <path d="M860 380 Q852 330 868 300 M878 380 Q884 338 874 312" stroke="#3f8f75" stroke-width="6"/>
-    </g>
-    <path d="M380 386 A44 34 0 0 1 468 386Z" fill="#f6c548"/>
-    <path d="M392 380 Q404 362 416 380 Q428 362 440 380 Q452 364 460 380" stroke="#d9a72c" stroke-width="3" fill="none"/>
-    <path d="M940 384 A34 26 0 0 1 1008 384Z" fill="#f8c7b8"/>
-    <circle cx="660" cy="378" r="16" fill="#c97bb6"/><circle cx="684" cy="382" r="12" fill="#e29bd0"/>
-  </svg>
 </header>
 
-<main>
-<section class="band" id="about">
-  <div class="wrap about">
-    <div>
-      <span class="note">log entry: who I am</span>
-      <h2>Robots, reefs and making things</h2>
-      <p>I'm a first-year PhD student in Mechanical Engineering at the University of Delaware. I study autonomous surface and underwater vehicles (ASVs and AUVs), and how a team of them can share the work of monitoring coral reef health.</p>
-      <p>Before Delaware, I earned my B.S. (summa cum laude) and M.S. in Mechanical Engineering, on the Dynamic Systems and Controls track, at the University of Pittsburgh. I'm a scuba diver too, and one of my projects teaches a robot to guide a diver safely back to the surface.</p>
-      <div class="chips">
-        <span class="chip">Coral reef monitoring</span>
-        <span class="chip">ASVs and AUVs</span>
-        <span class="chip">Heterogeneous robot teams</span>
-        <span class="chip">Multi-robot area coverage</span>
-        <span class="chip">Underwater human-robot interaction</span>
+<section class="hero" id="top">
+  <!-- The picture is drawn in code: water surface, a surface vessel and an underwater robot linked by sound, fish, and a reef. -->
+  <svg class="surface" viewBox="0 0 1440 62" preserveAspectRatio="none" aria-hidden="true">
+    <path fill="#2f86b0" d="M0 0 H1440 V52 Q1410.0 47 1380.0 52 Q1350.0 57 1320.0 52 Q1290.0 47 1260.0 52 Q1230.0 57 1200.0 52 Q1170.0 47 1140.0 52 Q1110.0 57 1080.0 52 Q1050.0 47 1020.0 52 Q990.0 57 960.0 52 Q930.0 47 900.0 52 Q870.0 57 840.0 52 Q810.0 47 780.0 52 Q750.0 57 720.0 52 Q690.0 47 660.0 52 Q630.0 57 600.0 52 Q570.0 47 540.0 52 Q510.0 57 480.0 52 Q450.0 47 420.0 52 Q390.0 57 360.0 52 Q330.0 47 300.0 52 Q270.0 57 240.0 52 Q210.0 47 180.0 52 Q150.0 57 120.0 52 Q90.0 47 60.0 52 Q30.0 57 0.0 52 Z"/>
+    <path fill="none" stroke="#d8f1f7" stroke-opacity=".45" stroke-width="1.5" vector-effect="non-scaling-stroke" d="M1440 52 Q1410.0 47 1380.0 52 Q1350.0 57 1320.0 52 Q1290.0 47 1260.0 52 Q1230.0 57 1200.0 52 Q1170.0 47 1140.0 52 Q1110.0 57 1080.0 52 Q1050.0 47 1020.0 52 Q990.0 57 960.0 52 Q930.0 47 900.0 52 Q870.0 57 840.0 52 Q810.0 47 780.0 52 Q750.0 57 720.0 52 Q690.0 47 660.0 52 Q630.0 57 600.0 52 Q570.0 47 540.0 52 Q510.0 57 480.0 52 Q450.0 47 420.0 52 Q390.0 57 360.0 52 Q330.0 47 300.0 52 Q270.0 57 240.0 52 Q210.0 47 180.0 52 Q150.0 57 120.0 52 Q90.0 47 60.0 52 Q30.0 57 0.0 52"/>
+  </svg>
+  <svg class="scene" viewBox="0 -30 560 550" aria-hidden="true">
+      <defs>
+        <linearGradient id="ray" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+        <linearGradient id="auv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7fbfc"/><stop offset=".55" stop-color="#dcebef"/><stop offset="1" stop-color="#b7d0d8"/></linearGradient>
+        <linearGradient id="beam" x1="1" y1="0" x2="0" y2="0"><stop offset="0" stop-color="#fff6d8" stop-opacity=".32"/><stop offset="1" stop-color="#fff6d8" stop-opacity="0"/></linearGradient>
+        <linearGradient id="hull" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7fbfc"/><stop offset="1" stop-color="#c9dde4"/></linearGradient>
+      </defs>
+      <!-- light from the surface -->
+      <path fill="url(#ray)" d="M120 40 L160 40 L260 520 L110 520Z M250 40 L274 40 L380 520 L300 520Z M392 40 L420 40 L545 520 L470 520Z"/>
+      <!-- marine snow -->
+      <g fill="#fff" opacity=".28"><circle cx="254.3" cy="315.1" r="1.7"/><circle cx="261.5" cy="293.3" r="1.4"/><circle cx="109.7" cy="295.0" r="1.4"/><circle cx="438.2" cy="119.5" r="1.1"/><circle cx="59.0" cy="420.1" r="1.5"/><circle cx="32.6" cy="492.5" r="1.8"/><circle cx="363.1" cy="338.5" r="1.0"/><circle cx="18.1" cy="301.9" r="0.9"/><circle cx="112.7" cy="181.6" r="0.8"/><circle cx="260.5" cy="265.0" r="1.6"/><circle cx="290.3" cy="348.9" r="1.3"/><circle cx="367.7" cy="272.1" r="1.1"/><circle cx="548.7" cy="498.2" r="1.6"/><circle cx="392.2" cy="212.4" r="1.0"/><circle cx="166.1" cy="109.5" r="1.6"/><circle cx="226.2" cy="435.6" r="1.2"/><circle cx="527.3" cy="435.9" r="0.8"/><circle cx="123.2" cy="462.3" r="1.3"/><circle cx="539.4" cy="246.9" r="0.9"/><circle cx="349.9" cy="407.0" r="1.1"/><circle cx="57.1" cy="219.7" r="1.8"/><circle cx="419.3" cy="129.6" r="1.0"/><circle cx="64.6" cy="105.2" r="1.6"/><circle cx="105.9" cy="314.9" r="1.2"/><circle cx="113.0" cy="387.4" r="0.9"/><circle cx="357.6" cy="128.9" r="1.2"/></g>
+      <!-- fish -->
+      <g fill="#bfe8de" opacity=".55" transform="translate(372 150)"><path d="M107.9 69.6 q8.0 -5.4 16.1 0 q-8.0 5.4 -16.1 0Z M123.0 69.6 l5.4 -4.0 v8.0Z"/><path d="M116.2 41.0 q9.0 -6.0 18.0 0 q-9.0 6.0 -18.0 0Z M133.2 41.0 l6.0 -4.5 v9.0Z"/><path d="M62.7 78.6 q7.4 -5.0 14.9 0 q-7.4 5.0 -14.9 0Z M76.7 78.6 l5.0 -3.7 v7.4Z"/><path d="M120.9 39.3 q6.8 -4.5 13.6 0 q-6.8 4.5 -13.6 0Z M133.7 39.3 l4.5 -3.4 v6.8Z"/><path d="M83.0 71.9 q7.0 -4.7 14.1 0 q-7.0 4.7 -14.1 0Z M96.3 71.9 l4.7 -3.5 v7.0Z"/><path d="M19.3 62.2 q7.1 -4.8 14.3 0 q-7.1 4.8 -14.3 0Z M32.7 62.2 l4.8 -3.6 v7.1Z"/><path d="M111.5 60.5 q7.5 -5.0 14.9 0 q-7.5 5.0 -14.9 0Z M125.6 60.5 l5.0 -3.7 v7.5Z"/><path d="M7.8 47.4 q8.5 -5.7 17.0 0 q-8.5 5.7 -17.0 0Z M23.8 47.4 l5.7 -4.2 v8.5Z"/><path d="M17.8 57.7 q8.4 -5.6 16.9 0 q-8.4 5.6 -16.9 0Z M33.7 57.7 l5.6 -4.2 v8.4Z"/><path d="M131.9 70.0 q8.8 -5.8 17.5 0 q-8.8 5.8 -17.5 0Z M148.5 70.0 l5.8 -4.4 v8.8Z"/><path d="M113.1 40.2 q7.5 -5.0 15.1 0 q-7.5 5.0 -15.1 0Z M127.3 40.2 l5.0 -3.8 v7.5Z"/><path d="M55.5 64.9 q8.3 -5.5 16.6 0 q-8.3 5.5 -16.6 0Z M71.2 64.9 l5.5 -4.1 v8.3Z"/><path d="M82.8 62.4 q7.0 -4.6 13.9 0 q-7.0 4.6 -13.9 0Z M96.0 62.4 l4.6 -3.5 v7.0Z"/><path d="M89.2 74.3 q6.5 -4.3 12.9 0 q-6.5 4.3 -12.9 0Z M101.4 74.3 l4.3 -3.2 v6.5Z"/></g>
+      <g fill="#bfe8de" opacity=".32" transform="translate(30 70) scale(.75)"><path d="M107.9 69.6 q8.0 -5.4 16.1 0 q-8.0 5.4 -16.1 0Z M123.0 69.6 l5.4 -4.0 v8.0Z"/><path d="M116.2 41.0 q9.0 -6.0 18.0 0 q-9.0 6.0 -18.0 0Z M133.2 41.0 l6.0 -4.5 v9.0Z"/><path d="M62.7 78.6 q7.4 -5.0 14.9 0 q-7.4 5.0 -14.9 0Z M76.7 78.6 l5.0 -3.7 v7.4Z"/><path d="M120.9 39.3 q6.8 -4.5 13.6 0 q-6.8 4.5 -13.6 0Z M133.7 39.3 l4.5 -3.4 v6.8Z"/><path d="M83.0 71.9 q7.0 -4.7 14.1 0 q-7.0 4.7 -14.1 0Z M96.3 71.9 l4.7 -3.5 v7.0Z"/><path d="M19.3 62.2 q7.1 -4.8 14.3 0 q-7.1 4.8 -14.3 0Z M32.7 62.2 l4.8 -3.6 v7.1Z"/><path d="M111.5 60.5 q7.5 -5.0 14.9 0 q-7.5 5.0 -14.9 0Z M125.6 60.5 l5.0 -3.7 v7.5Z"/><path d="M7.8 47.4 q8.5 -5.7 17.0 0 q-8.5 5.7 -17.0 0Z M23.8 47.4 l5.7 -4.2 v8.5Z"/><path d="M17.8 57.7 q8.4 -5.6 16.9 0 q-8.4 5.6 -16.9 0Z M33.7 57.7 l5.6 -4.2 v8.4Z"/><path d="M131.9 70.0 q8.8 -5.8 17.5 0 q-8.8 5.8 -17.5 0Z M148.5 70.0 l5.8 -4.4 v8.8Z"/><path d="M113.1 40.2 q7.5 -5.0 15.1 0 q-7.5 5.0 -15.1 0Z M127.3 40.2 l5.0 -3.8 v7.5Z"/><path d="M55.5 64.9 q8.3 -5.5 16.6 0 q-8.3 5.5 -16.6 0Z M71.2 64.9 l5.5 -4.1 v8.3Z"/><path d="M82.8 62.4 q7.0 -4.6 13.9 0 q-7.0 4.6 -13.9 0Z M96.0 62.4 l4.6 -3.5 v7.0Z"/><path d="M89.2 74.3 q6.5 -4.3 12.9 0 q-6.5 4.3 -12.9 0Z M101.4 74.3 l4.3 -3.2 v6.5Z"/></g>
+      <!-- acoustic link between the two vehicles -->
+      <g class="link" fill="none" stroke="#9fe3d3" stroke-linecap="round">
+        <path stroke-opacity=".35" stroke-dasharray="1 8" d="M372 54 L222 284"/>
+        <path stroke-width="1.6" stroke-opacity="0.75" stroke-dasharray="2 5" d="M366.8 75.5 A28 28 0 0 1 349.3 64.4"/><path stroke-width="1.6" stroke-opacity="0.57" stroke-dasharray="2 5" d="M362.7 97.1 A50 50 0 0 1 331.4 77.2"/><path stroke-width="1.6" stroke-opacity="0.39" stroke-dasharray="2 5" d="M358.7 118.8 A72 72 0 0 1 313.6 90.1"/><path stroke-width="1.6" stroke-opacity="0.75" stroke-dasharray="2 5" d="M219.1 254.4 A30 30 0 0 1 239.4 268.0"/><path stroke-width="1.6" stroke-opacity="0.57" stroke-dasharray="2 5" d="M222.8 232.7 A52 52 0 0 1 258.0 256.3"/>
+      </g>
+      <!-- autonomous surface vehicle -->
+      <g class="asv">
+                <path stroke="#fff" stroke-opacity=".25" stroke-width="2" stroke-linecap="round" d="M322 50 H446 M336 56 H432 M350 62 H418"/>
+        <line x1="372" y1="16" x2="372" y2="-4" stroke="#d7e6eb" stroke-width="2"/>
+        <circle cx="372" cy="-7" r="3.2" fill="#f29bb2"/>
+        <path fill="#d7e6eb" d="M386 16 a7 7 0 0 1 14 0Z"/>
+        <rect x="346" y="14" width="56" height="17" rx="4" fill="#dbe9ee"/>
+        <rect x="352" y="19" width="42" height="5" rx="2.5" fill="#1d5c79"/>
+        <path fill="#2a6f8f" stroke="#cfe3ea" stroke-width=".8" d="M408 24 L440 22 L442 28 L410 30Z"/>
+        <path fill="url(#hull)" d="M320 30 H446 C453 30 458 34 458 38 L452 45 H326 C320 45 315 41 315 36 C315 33 317 30 320 30Z"/>
+        <rect x="322" y="35" width="128" height="3" fill="#e7849f"/>
+        <path stroke="#e6f6fa" stroke-opacity=".7" stroke-width="1.6" stroke-linecap="round" d="M278 41 H312 M462 41 H504 M290 46 H306 M468 46 H490"/>
+      </g>
+      <!-- autonomous underwater vehicle -->
+      <g class="auv">
+        <path fill="url(#beam)" d="M118 295 L0 248 L0 352 L118 305Z"/>
+        <path fill="#1d5c79" d="M280 282 L294 266 L302 266 L297 283Z M280 318 L294 334 L302 334 L297 317Z"/>
+        <path fill="url(#auv)" d="M118 300 C118 287 132 281 150 281 H282 C293 281 299 290 305 300 C299 310 293 319 282 319 H150 C132 319 118 313 118 300Z"/>
+        <path fill="#ef9fb4" d="M150 281 C132 281 118 287 118 300 C118 313 132 319 150 319Z"/>
+        <rect x="258" y="281" width="5" height="38" fill="#1d5c79" opacity=".45"/>
+        <path stroke="#fff" stroke-opacity=".75" stroke-width="2.4" stroke-linecap="round" d="M158 287 H276"/>
+        <circle cx="172" cy="294" r="4" fill="#1d5c79"/>
+        <circle cx="186" cy="294" r="2" fill="#1d5c79" opacity=".6"/>
+        <rect x="304" y="290" width="9" height="20" rx="3.5" fill="#1d5c79"/>
+        <g fill="#fff" fill-opacity=".55"><circle cx="322" cy="290" r="2.5"/><circle cx="330" cy="279" r="1.8"/><circle cx="325" cy="266" r="3"/><circle cx="336" cy="252" r="2"/><circle cx="331" cy="236" r="2.6"/></g>
+      </g>
+    </svg>
+
+  <svg class="reef" viewBox="0 0 1440 170" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<path class="r-back" d="M0 170 L0 80.8 Q0.0 80.8 51.4 87.7 Q102.9 94.7 154.3 106.0 Q205.7 117.2 257.1 113.0 Q308.6 108.8 360.0 96.3 Q411.4 83.8 462.9 84.4 Q514.3 85.1 565.7 93.1 Q617.1 101.1 668.6 107.5 Q720.0 113.9 771.4 106.6 Q822.9 99.3 874.3 92.3 Q925.7 85.3 977.1 87.2 Q1028.6 89.0 1080.0 99.6 Q1131.4 110.2 1182.9 111.0 Q1234.3 111.7 1285.7 105.5 Q1337.1 99.2 1388.6 91.1 T1440.0 82.9 L1440 170 Z"/>
+<path class="k1" stroke-width="5.0" d="M37.8 143.5 Q27.4 121.3 20.8 99.1"/><path class="k1" stroke-width="3.6" d="M20.8 99.1 Q11.4 88.6 -2.6 78.1"/><path class="k1" stroke-width="2.6" d="M-2.6 78.1 Q-11.4 75.4 -21.6 72.7"/><path class="k1" stroke-width="1.9" d="M-21.6 72.7 Q-30.4 73.9 -35.7 75.2"/><path class="k1" stroke-width="1.9" d="M-21.6 72.7 Q-28.8 68.1 -32.0 63.5"/><path class="k1" stroke-width="2.6" d="M-2.6 78.1 Q-3.5 67.2 -9.4 56.3"/><path class="k1" stroke-width="1.9" d="M-9.4 56.3 Q-13.5 50.5 -21.2 44.8"/><path class="k1" stroke-width="1.9" d="M-9.4 56.3 Q-8.3 48.2 -6.7 40.0"/><path class="k1" stroke-width="3.6" d="M20.8 99.1 Q22.2 85.0 21.9 70.8"/><path class="k1" stroke-width="2.6" d="M21.9 70.8 Q18.7 61.0 15.8 51.2"/><path class="k1" stroke-width="1.9" d="M15.8 51.2 Q12.9 46.0 5.2 40.9"/><path class="k1" stroke-width="1.9" d="M15.8 51.2 Q17.6 44.3 15.9 37.4"/><path class="k1" stroke-width="2.6" d="M21.9 70.8 Q27.9 63.0 31.2 55.1"/><path class="k1" stroke-width="1.9" d="M31.2 55.1 Q34.6 49.9 32.1 44.6"/><path class="k1" stroke-width="1.9" d="M31.2 55.1 Q38.7 51.7 40.2 48.2"/><path class="k1" stroke-width="5.0" d="M32.6 143.5 Q36.3 120.9 32.5 98.4"/><path class="k1" stroke-width="3.6" d="M32.5 98.4 Q22.0 84.1 18.2 69.8"/><path class="k1" stroke-width="2.6" d="M18.2 69.8 Q13.6 63.6 2.2 57.5"/><path class="k1" stroke-width="1.9" d="M2.2 57.5 Q-2.0 56.2 -9.6 54.8"/><path class="k1" stroke-width="1.9" d="M2.2 57.5 Q-0.2 51.3 -3.3 45.2"/><path class="k1" stroke-width="2.6" d="M18.2 69.8 Q18.6 58.1 17.7 46.3"/><path class="k1" stroke-width="1.9" d="M17.7 46.3 Q13.5 39.4 11.1 32.6"/><path class="k1" stroke-width="1.9" d="M17.7 46.3 Q17.9 38.9 23.1 31.5"/><path class="k1" stroke-width="3.6" d="M32.5 98.4 Q39.7 86.0 44.3 73.5"/><path class="k1" stroke-width="2.6" d="M44.3 73.5 Q45.5 64.6 42.5 55.6"/><path class="k1" stroke-width="1.9" d="M42.5 55.6 Q42.4 49.7 36.8 43.9"/><path class="k1" stroke-width="1.9" d="M42.5 55.6 Q45.4 49.6 47.8 43.6"/><path class="k1" stroke-width="2.6" d="M44.3 73.5 Q49.5 68.1 58.3 62.7"/><path class="k1" stroke-width="1.9" d="M58.3 62.7 Q64.8 57.4 64.9 52.0"/><path class="k1" stroke-width="1.9" d="M58.3 62.7 Q64.9 62.0 70.2 61.2"/><path class="k1" stroke-width="5.0" d="M34.7 143.5 Q49.1 123.2 56.8 102.9"/><path class="k1" stroke-width="3.6" d="M56.8 102.9 Q56.9 86.5 55.2 70.2"/><path class="k1" stroke-width="2.6" d="M55.2 70.2 Q53.1 60.6 45.4 51.0"/><path class="k1" stroke-width="1.9" d="M45.4 51.0 Q37.3 46.7 35.3 42.3"/><path class="k1" stroke-width="1.9" d="M45.4 51.0 Q44.2 44.4 45.7 37.7"/><path class="k1" stroke-width="2.6" d="M55.2 70.2 Q55.5 59.0 61.4 47.8"/><path class="k1" stroke-width="1.9" d="M61.4 47.8 Q59.8 40.1 56.9 32.4"/><path class="k1" stroke-width="1.9" d="M61.4 47.8 Q68.3 41.3 72.3 34.9"/><path class="k1" stroke-width="3.6" d="M56.8 102.9 Q68.7 95.0 78.9 87.2"/><path class="k1" stroke-width="2.6" d="M78.9 87.2 Q82.0 79.1 87.2 71.0"/><path class="k1" stroke-width="1.9" d="M87.2 71.0 Q82.8 64.3 86.0 57.7"/><path class="k1" stroke-width="1.9" d="M87.2 71.0 Q89.1 66.5 96.9 61.9"/><path class="k1" stroke-width="2.6" d="M78.9 87.2 Q90.6 86.1 95.3 85.1"/><path class="k1" stroke-width="1.9" d="M95.3 85.1 Q96.2 82.4 103.4 79.6"/><path class="k1" stroke-width="1.9" d="M95.3 85.1 Q101.5 86.2 105.4 87.4"/>
+<path class="g2" d="M63.6 149.5 C65.6 137.1 73.4 130.9 71.4 118.5 M70.9 149.5 C70.4 135.4 68.5 128.3 69.0 114.1 M76.3 149.5 C73.2 136.6 61.2 130.2 64.2 117.3 M79.9 149.5 C83.0 139.7 95.5 134.8 92.4 125.0"/>
+<path class="g1" d="M108.8 142.6 C110.7 118.5 118.3 106.4 116.4 82.3 M114.3 142.6 C113.9 122.1 112.4 111.8 112.8 91.3 M120.8 142.6 C117.9 119.1 106.2 107.3 109.1 83.8 M123.4 142.6 C122.9 118.6 120.9 106.6 121.4 82.6 M131.3 142.6 C130.9 127.1 129.3 119.4 129.7 104.0 M136.1 142.6 C139.3 124.8 152.2 115.9 148.9 98.2"/>
+<path class="g2" d="M140.6 148.6 C143.9 138.3 157.3 133.2 154.0 123.0 M146.9 148.6 C148.1 136.7 152.8 130.7 151.6 118.8 M149.1 148.6 C147.6 138.2 141.5 133.0 143.0 122.5 M156.0 148.6 C159.4 138.2 173.0 133.0 169.6 122.7"/>
+<path class="fan" d="M176.0 142.9 Q161.3 110.4 131.1 104.6 M176.0 142.9 Q165.3 116.1 142.5 107.4 M176.0 142.9 Q167.4 111.8 148.2 93.7 M176.0 142.9 Q170.7 114.6 158.5 94.6 M176.0 142.9 Q173.1 112.7 166.6 88.8 M176.0 142.9 Q176.1 115.6 176.3 93.3 M176.0 142.9 Q178.7 114.1 185.1 91.3 M176.0 142.9 Q182.7 110.1 197.9 87.5 M176.0 142.9 Q185.1 113.1 205.5 97.4 M176.0 142.9 Q186.6 114.9 209.4 104.5 M176.0 142.9 Q187.8 116.5 212.5 111.7"/>
+<path class="dome" d="M220.4 146.2 A31.0 23.7 0 0 1 282.5 146.2 Z"/><path class="d-line" d="M240.6 146.2 Q251.5 129.7 262.3 146.2"/><path class="d-line" d="M232.9 146.2 Q251.5 117.8 270.1 146.2"/><path class="d-line" d="M225.1 146.2 Q251.5 106.0 277.8 146.2"/>
+<path class="g2" d="M283.4 150.2 C285.0 138.6 291.3 132.8 289.7 121.2 M287.4 150.2 C284.4 140.0 272.2 134.9 275.3 124.8 M291.9 150.2 C291.0 140.6 287.6 135.8 288.5 126.1 M298.0 150.2 C295.3 136.1 284.3 129.1 287.0 115.0"/>
+<rect class="tube" x="349.3" y="111.6" width="8" height="30.9" rx="4"/><rect class="tube" x="358.3" y="100.4" width="8" height="42.0" rx="4"/><rect class="tube" x="368.3" y="115.9" width="8" height="26.6" rx="4"/>
+<path class="k2" stroke-width="5.0" d="M405.1 143.4 Q404.3 129.0 396.5 114.6"/><path class="k2" stroke-width="3.6" d="M396.5 114.6 Q386.4 106.2 383.9 97.7"/><path class="k2" stroke-width="2.6" d="M383.9 97.7 Q379.4 93.9 372.4 90.1"/><path class="k2" stroke-width="2.6" d="M383.9 97.7 Q381.3 90.5 379.2 83.2"/><path class="k2" stroke-width="3.6" d="M396.5 114.6 Q398.3 105.4 399.0 96.1"/><path class="k2" stroke-width="2.6" d="M399.0 96.1 Q395.3 91.1 395.0 86.0"/><path class="k2" stroke-width="2.6" d="M399.0 96.1 Q400.3 90.6 407.0 85.1"/><path class="k2" stroke-width="5.0" d="M406.5 143.4 Q404.4 130.8 408.3 118.3"/><path class="k2" stroke-width="3.6" d="M408.3 118.3 Q403.9 111.2 404.2 104.2"/><path class="k2" stroke-width="2.6" d="M404.2 104.2 Q404.5 100.5 398.9 96.9"/><path class="k2" stroke-width="2.6" d="M404.2 104.2 Q405.6 99.7 406.4 95.3"/><path class="k2" stroke-width="3.6" d="M408.3 118.3 Q415.4 110.3 415.5 102.4"/><path class="k2" stroke-width="2.6" d="M415.5 102.4 Q419.1 96.4 416.5 90.4"/><path class="k2" stroke-width="2.6" d="M415.5 102.4 Q416.8 98.6 423.4 94.9"/><path class="k2" stroke-width="5.0" d="M401.3 143.4 Q406.4 131.9 410.0 120.4"/><path class="k2" stroke-width="3.6" d="M410.0 120.4 Q408.3 113.2 409.3 106.1"/><path class="k2" stroke-width="2.6" d="M409.3 106.1 Q407.3 101.9 405.6 97.8"/><path class="k2" stroke-width="2.6" d="M409.3 106.1 Q412.6 101.8 412.5 97.6"/><path class="k2" stroke-width="3.6" d="M410.0 120.4 Q411.8 115.8 421.3 111.3"/><path class="k2" stroke-width="2.6" d="M421.3 111.3 Q420.0 106.9 426.4 102.5"/><path class="k2" stroke-width="2.6" d="M421.3 111.3 Q426.8 109.8 431.1 108.3"/>
+<path class="g2" d="M435.6 149.4 C437.7 136.2 446.1 129.6 444.0 116.4 M440.9 149.4 C442.8 136.5 450.6 130.0 448.6 117.0 M443.4 149.4 C442.4 137.5 438.0 131.6 439.1 119.7 M450.1 149.4 C451.3 137.7 455.8 131.8 454.7 120.0"/>
+<path class="k1" stroke-width="5.0" d="M477.4 147.8 Q467.2 125.2 460.7 102.6"/><path class="k1" stroke-width="3.6" d="M460.7 102.6 Q450.8 92.5 441.4 82.4"/><path class="k1" stroke-width="2.6" d="M441.4 82.4 Q434.3 79.3 422.8 76.1"/><path class="k1" stroke-width="1.9" d="M422.8 76.1 Q418.6 76.4 410.6 76.7"/><path class="k1" stroke-width="1.9" d="M422.8 76.1 Q419.7 71.8 413.6 67.4"/><path class="k1" stroke-width="2.6" d="M441.4 82.4 Q441.1 74.3 435.9 66.3"/><path class="k1" stroke-width="1.9" d="M435.9 66.3 Q433.9 62.2 428.9 58.2"/><path class="k1" stroke-width="1.9" d="M435.9 66.3 Q432.9 60.2 436.5 54.1"/><path class="k1" stroke-width="3.6" d="M460.7 102.6 Q462.7 85.7 465.5 68.8"/><path class="k1" stroke-width="2.6" d="M465.5 68.8 Q462.8 59.4 457.9 50.0"/><path class="k1" stroke-width="1.9" d="M457.9 50.0 Q454.4 45.2 449.5 40.5"/><path class="k1" stroke-width="1.9" d="M457.9 50.0 Q457.3 43.8 458.9 37.6"/><path class="k1" stroke-width="2.6" d="M465.5 68.8 Q473.2 59.0 480.7 49.1"/><path class="k1" stroke-width="1.9" d="M480.7 49.1 Q485.3 40.9 485.0 32.7"/><path class="k1" stroke-width="1.9" d="M480.7 49.1 Q487.2 43.9 495.8 38.7"/><path class="k1" stroke-width="5.0" d="M475.9 147.8 Q474.0 127.0 478.7 106.2"/><path class="k1" stroke-width="3.6" d="M478.7 106.2 Q470.1 92.3 467.7 78.3"/><path class="k1" stroke-width="2.6" d="M467.7 78.3 Q457.4 71.7 451.9 65.1"/><path class="k1" stroke-width="1.9" d="M451.9 65.1 Q442.9 64.0 438.5 62.9"/><path class="k1" stroke-width="1.9" d="M451.9 65.1 Q445.1 58.2 446.1 51.4"/><path class="k1" stroke-width="2.6" d="M467.7 78.3 Q465.6 67.8 466.1 57.2"/><path class="k1" stroke-width="1.9" d="M466.1 57.2 Q461.0 50.5 458.9 43.7"/><path class="k1" stroke-width="1.9" d="M466.1 57.2 Q465.3 50.8 470.4 44.4"/><path class="k1" stroke-width="3.6" d="M478.7 106.2 Q483.8 91.9 490.2 77.6"/><path class="k1" stroke-width="2.6" d="M490.2 77.6 Q493.0 66.9 488.1 56.2"/><path class="k1" stroke-width="1.9" d="M488.1 56.2 Q488.5 50.1 482.6 44.0"/><path class="k1" stroke-width="1.9" d="M488.1 56.2 Q490.7 49.4 494.2 42.6"/><path class="k1" stroke-width="2.6" d="M490.2 77.6 Q498.7 70.6 507.0 63.5"/><path class="k1" stroke-width="1.9" d="M507.0 63.5 Q509.5 57.1 513.5 50.6"/><path class="k1" stroke-width="1.9" d="M507.0 63.5 Q511.5 62.1 519.7 60.6"/><path class="k1" stroke-width="5.0" d="M475.0 147.8 Q479.0 125.3 490.6 102.7"/><path class="k1" stroke-width="3.6" d="M490.6 102.7 Q488.2 88.5 487.9 74.3"/><path class="k1" stroke-width="2.6" d="M487.9 74.3 Q486.7 66.7 478.6 59.2"/><path class="k1" stroke-width="1.9" d="M478.6 59.2 Q476.9 56.3 469.1 53.5"/><path class="k1" stroke-width="1.9" d="M478.6 59.2 Q477.2 53.3 476.3 47.3"/><path class="k1" stroke-width="2.6" d="M487.9 74.3 Q489.2 65.1 492.4 56.0"/><path class="k1" stroke-width="1.9" d="M492.4 56.0 Q490.2 50.2 490.8 44.3"/><path class="k1" stroke-width="1.9" d="M492.4 56.0 Q500.3 51.4 501.4 46.8"/><path class="k1" stroke-width="3.6" d="M490.6 102.7 Q499.9 91.9 512.1 81.0"/><path class="k1" stroke-width="2.6" d="M512.1 81.0 Q517.6 71.7 518.4 62.4"/><path class="k1" stroke-width="1.9" d="M518.4 62.4 Q513.2 55.3 515.9 48.3"/><path class="k1" stroke-width="1.9" d="M518.4 62.4 Q518.5 57.3 526.0 52.1"/><path class="k1" stroke-width="2.6" d="M512.1 81.0 Q523.4 76.2 531.3 71.4"/><path class="k1" stroke-width="1.9" d="M531.3 71.4 Q538.9 66.4 540.8 61.5"/><path class="k1" stroke-width="1.9" d="M531.3 71.4 Q541.2 70.6 543.9 69.9"/>
+<path class="g2" d="M505.9 153.8 C502.4 138.5 488.5 130.8 492.0 115.5 M511.8 153.8 C508.6 139.0 495.9 131.6 499.1 116.8 M516.3 153.8 C514.0 139.1 505.0 131.8 507.3 117.1 M521.9 153.8 C521.6 141.9 520.2 136.0 520.5 124.1"/>
+<path class="g1" d="M545.1 142.6 C546.1 127.9 550.5 120.5 549.4 105.8 M549.0 142.6 C548.1 124.4 544.2 115.3 545.2 97.2 M554.0 142.6 C550.7 124.7 537.3 115.7 540.7 97.8 M560.5 142.6 C557.5 128.6 545.8 121.6 548.7 107.6 M565.5 142.6 C562.7 121.8 551.9 111.5 554.6 90.7 M569.7 142.6 C572.9 123.6 585.8 114.1 582.5 95.1"/>
+<path class="fan" d="M630.0 145.1 Q613.7 111.0 580.5 107.6 M630.0 145.1 Q617.2 112.8 589.9 102.1 M630.0 145.1 Q621.0 115.9 601.2 100.5 M630.0 145.1 Q624.9 116.2 613.4 95.2 M630.0 145.1 Q627.2 114.5 620.6 90.2 M630.0 145.1 Q629.9 114.2 629.8 88.9 M630.0 145.1 Q632.8 111.9 639.3 85.4 M630.0 145.1 Q635.1 116.0 647.0 95.0 M630.0 145.1 Q637.9 115.8 655.6 98.3 M630.0 145.1 Q642.7 111.4 670.1 98.7 M630.0 145.1 Q643.1 116.8 670.0 112.8"/>
+<path class="g2" d="M658.5 151.1 C661.2 138.0 672.2 131.5 669.5 118.4 M664.5 151.1 C662.3 141.1 653.6 136.0 655.8 126.0 M668.3 151.1 C666.2 141.4 657.6 136.6 659.7 126.9 M676.4 151.1 C674.2 141.6 665.2 136.8 667.5 127.2"/>
+<path class="dome" d="M686.3 151.0 A28.0 21.4 0 0 1 742.2 151.0 Z"/><path class="d-line" d="M704.5 151.0 Q714.2 136.0 724.0 151.0"/><path class="d-line" d="M697.5 151.0 Q714.2 125.3 731.0 151.0"/><path class="d-line" d="M690.5 151.0 Q714.2 114.5 738.0 151.0"/>
+<path class="g2" d="M743.4 155.0 C743.7 140.6 745.1 133.5 744.7 119.1 M747.6 155.0 C750.9 140.3 764.1 133.0 760.8 118.3 M754.5 155.0 C756.6 140.2 764.9 132.8 762.8 118.0 M759.0 155.0 C761.5 142.0 771.2 135.5 768.8 122.5"/>
+<rect class="tube" x="786.4" y="111.1" width="8" height="33.8" rx="4"/><rect class="tube" x="795.4" y="98.9" width="8" height="45.9" rx="4"/><rect class="tube" x="805.4" y="117.0" width="8" height="27.8" rx="4"/>
+<path class="k2" stroke-width="5.0" d="M842.9 146.2 Q838.3 130.1 834.2 113.9"/><path class="k2" stroke-width="3.6" d="M834.2 113.9 Q824.6 105.4 820.0 96.9"/><path class="k2" stroke-width="2.6" d="M820.0 96.9 Q815.8 93.7 806.9 90.5"/><path class="k2" stroke-width="2.6" d="M820.0 96.9 Q814.7 90.7 815.9 84.5"/><path class="k2" stroke-width="3.6" d="M834.2 113.9 Q832.9 102.3 838.9 90.7"/><path class="k2" stroke-width="2.6" d="M838.9 90.7 Q838.9 82.0 836.5 73.4"/><path class="k2" stroke-width="2.6" d="M838.9 90.7 Q839.2 83.8 847.2 76.9"/><path class="k2" stroke-width="5.0" d="M843.5 146.2 Q841.3 131.8 843.2 117.5"/><path class="k2" stroke-width="3.6" d="M843.2 117.5 Q838.9 110.0 835.6 102.5"/><path class="k2" stroke-width="2.6" d="M835.6 102.5 Q831.9 98.8 826.0 95.2"/><path class="k2" stroke-width="2.6" d="M835.6 102.5 Q835.2 96.9 835.4 91.4"/><path class="k2" stroke-width="3.6" d="M843.2 117.5 Q851.7 109.7 852.2 102.0"/><path class="k2" stroke-width="2.6" d="M852.2 102.0 Q851.6 95.6 853.8 89.2"/><path class="k2" stroke-width="2.6" d="M852.2 102.0 Q853.1 98.5 860.9 95.0"/><path class="k2" stroke-width="5.0" d="M845.4 146.2 Q851.7 131.9 859.9 117.7"/><path class="k2" stroke-width="3.6" d="M859.9 117.7 Q857.1 106.1 862.3 94.4"/><path class="k2" stroke-width="2.6" d="M862.3 94.4 Q860.3 87.5 858.7 80.5"/><path class="k2" stroke-width="2.6" d="M862.3 94.4 Q863.0 86.8 870.5 79.3"/><path class="k2" stroke-width="3.6" d="M859.9 117.7 Q866.9 111.4 877.6 105.2"/><path class="k2" stroke-width="2.6" d="M877.6 105.2 Q884.2 99.4 883.4 93.6"/><path class="k2" stroke-width="2.6" d="M877.6 105.2 Q882.9 103.0 892.3 100.9"/>
+<path class="g2" d="M874.6 152.2 C877.8 141.5 890.5 136.2 887.4 125.6 M878.3 152.2 C879.1 140.4 882.5 134.5 881.7 122.7 M882.0 152.2 C881.4 141.7 879.2 136.4 879.7 125.9 M887.2 152.2 C886.6 138.7 884.2 132.0 884.8 118.5"/>
+<path class="k1" stroke-width="5.0" d="M914.9 148.7 Q904.6 126.1 900.1 103.4"/><path class="k1" stroke-width="3.6" d="M900.1 103.4 Q888.3 93.7 880.2 84.1"/><path class="k1" stroke-width="2.6" d="M880.2 84.1 Q871.9 80.5 861.9 76.9"/><path class="k1" stroke-width="1.9" d="M861.9 76.9 Q852.5 77.2 848.8 77.5"/><path class="k1" stroke-width="1.9" d="M861.9 76.9 Q860.3 72.8 852.2 68.6"/><path class="k1" stroke-width="2.6" d="M880.2 84.1 Q874.4 76.2 875.4 68.4"/><path class="k1" stroke-width="1.9" d="M875.4 68.4 Q870.7 64.5 867.4 60.5"/><path class="k1" stroke-width="1.9" d="M875.4 68.4 Q871.9 62.6 875.5 56.8"/><path class="k1" stroke-width="3.6" d="M900.1 103.4 Q898.6 86.2 903.7 69.0"/><path class="k1" stroke-width="2.6" d="M903.7 69.0 Q897.6 56.6 897.7 44.2"/><path class="k1" stroke-width="1.9" d="M897.7 44.2 Q890.4 38.3 886.1 32.4"/><path class="k1" stroke-width="1.9" d="M897.7 44.2 Q900.2 35.6 899.5 26.9"/><path class="k1" stroke-width="2.6" d="M903.7 69.0 Q910.6 59.8 912.5 50.7"/><path class="k1" stroke-width="1.9" d="M912.5 50.7 Q913.1 44.1 912.2 37.6"/><path class="k1" stroke-width="1.9" d="M912.5 50.7 Q913.7 46.2 922.4 41.7"/><path class="k1" stroke-width="5.0" d="M916.9 148.7 Q922.0 123.1 924.4 97.6"/><path class="k1" stroke-width="3.6" d="M924.4 97.6 Q920.5 82.0 913.5 66.5"/><path class="k1" stroke-width="2.6" d="M913.5 66.5 Q902.6 59.3 896.0 52.1"/><path class="k1" stroke-width="1.9" d="M896.0 52.1 Q891.5 50.3 882.0 48.6"/><path class="k1" stroke-width="1.9" d="M896.0 52.1 Q894.6 45.8 887.9 39.5"/><path class="k1" stroke-width="2.6" d="M913.5 66.5 Q912.2 55.9 915.3 45.2"/><path class="k1" stroke-width="1.9" d="M915.3 45.2 Q914.9 38.8 910.1 32.4"/><path class="k1" stroke-width="1.9" d="M915.3 45.2 Q915.9 39.7 921.7 34.2"/><path class="k1" stroke-width="3.6" d="M924.4 97.6 Q930.4 81.5 940.1 65.5"/><path class="k1" stroke-width="2.6" d="M940.1 65.5 Q936.9 54.1 940.9 42.8"/><path class="k1" stroke-width="1.9" d="M940.9 42.8 Q935.7 36.2 934.0 29.7"/><path class="k1" stroke-width="1.9" d="M940.9 42.8 Q944.7 36.5 948.9 30.2"/><path class="k1" stroke-width="2.6" d="M940.1 65.5 Q952.8 56.3 958.7 47.1"/><path class="k1" stroke-width="1.9" d="M958.7 47.1 Q962.9 39.1 963.2 31.0"/><path class="k1" stroke-width="1.9" d="M958.7 47.1 Q965.3 42.8 975.6 38.4"/><path class="k1" stroke-width="5.0" d="M917.3 148.7 Q920.8 128.2 932.1 107.8"/><path class="k1" stroke-width="3.6" d="M932.1 107.8 Q935.1 95.0 930.3 82.3"/><path class="k1" stroke-width="2.6" d="M930.3 82.3 Q921.7 74.1 920.8 66.0"/><path class="k1" stroke-width="1.9" d="M920.8 66.0 Q918.8 62.3 911.5 58.6"/><path class="k1" stroke-width="1.9" d="M920.8 66.0 Q920.0 59.6 918.7 53.3"/><path class="k1" stroke-width="2.6" d="M930.3 82.3 Q931.4 74.5 936.4 66.8"/><path class="k1" stroke-width="1.9" d="M936.4 66.8 Q933.9 60.6 936.7 54.5"/><path class="k1" stroke-width="1.9" d="M936.4 66.8 Q938.7 63.4 944.6 60.1"/><path class="k1" stroke-width="3.6" d="M932.1 107.8 Q944.8 96.4 954.3 85.0"/><path class="k1" stroke-width="2.6" d="M954.3 85.0 Q955.4 74.3 959.8 63.6"/><path class="k1" stroke-width="1.9" d="M959.8 63.6 Q960.3 56.9 957.8 50.1"/><path class="k1" stroke-width="1.9" d="M959.8 63.6 Q963.8 58.9 969.0 54.1"/><path class="k1" stroke-width="2.6" d="M954.3 85.0 Q967.2 81.2 972.5 77.4"/><path class="k1" stroke-width="1.9" d="M972.5 77.4 Q980.4 72.6 981.5 67.8"/><path class="k1" stroke-width="1.9" d="M972.5 77.4 Q979.0 78.1 986.9 78.7"/>
+<path class="g2" d="M945.0 154.7 C945.9 138.8 949.3 130.9 948.5 115.0 M950.9 154.7 C952.7 137.1 960.0 128.3 958.1 110.7 M953.7 154.7 C953.4 142.1 952.1 135.8 952.4 123.2 M959.7 154.7 C961.3 136.6 967.9 127.6 966.2 109.6"/>
+<path class="g1" d="M995.8 149.0 C997.1 125.7 1002.4 114.0 1001.1 90.7 M1003.2 149.0 C1001.2 131.0 993.5 122.0 995.4 104.0 M1005.4 149.0 C1007.1 130.6 1013.8 121.4 1012.1 103.0 M1010.3 149.0 C1008.2 127.3 1000.0 116.5 1002.1 94.8 M1016.0 149.0 C1018.4 128.4 1028.1 118.1 1025.7 97.5 M1022.2 149.0 C1020.6 132.8 1014.1 124.7 1015.8 108.6"/>
+<path class="g2" d="M1024.9 155.0 C1026.5 140.5 1032.9 133.2 1031.3 118.8 M1029.9 155.0 C1028.0 142.4 1020.4 136.2 1022.3 123.6 M1038.3 155.0 C1036.9 140.6 1031.2 133.4 1032.6 119.0 M1042.2 155.0 C1040.6 142.8 1034.3 136.7 1035.9 124.5"/>
+<path class="fan" d="M1085.5 151.4 Q1070.4 120.1 1039.8 117.5 M1085.5 151.4 Q1073.2 118.6 1046.6 106.0 M1085.5 151.4 Q1077.0 123.1 1058.2 107.7 M1085.5 151.4 Q1079.8 120.4 1066.6 98.3 M1085.5 151.4 Q1082.2 120.3 1074.5 95.8 M1085.5 151.4 Q1085.4 119.6 1085.0 93.6 M1085.5 151.4 Q1087.8 123.3 1093.1 100.9 M1085.5 151.4 Q1091.7 122.4 1105.7 102.7 M1085.5 151.4 Q1094.5 119.5 1114.5 101.0 M1085.5 151.4 Q1096.2 123.8 1119.0 114.0 M1085.5 151.4 Q1100.1 120.4 1129.9 116.5"/>
+<path class="dome" d="M1106.5 151.0 A31.2 24.0 0 0 1 1168.9 151.0 Z"/><path class="d-line" d="M1126.8 151.0 Q1137.7 134.2 1148.6 151.0"/><path class="d-line" d="M1119.0 151.0 Q1137.7 122.3 1156.4 151.0"/><path class="d-line" d="M1111.2 151.0 Q1137.7 110.3 1164.2 151.0"/>
+<rect class="tube" x="1218.0" y="113.9" width="8" height="32.0" rx="4"/><rect class="tube" x="1227.0" y="99.3" width="8" height="46.6" rx="4"/><rect class="tube" x="1237.0" y="119.1" width="8" height="26.7" rx="4"/>
+<path class="k2" stroke-width="5.0" d="M1284.8 146.6 Q1279.2 131.6 1276.9 116.6"/><path class="k2" stroke-width="3.6" d="M1276.9 116.6 Q1271.5 108.0 1263.5 99.4"/><path class="k2" stroke-width="2.6" d="M1263.5 99.4 Q1256.5 97.1 1251.3 94.9"/><path class="k2" stroke-width="2.6" d="M1263.5 99.4 Q1261.3 92.1 1259.1 84.8"/><path class="k2" stroke-width="3.6" d="M1276.9 116.6 Q1282.8 107.1 1281.6 97.6"/><path class="k2" stroke-width="2.6" d="M1281.6 97.6 Q1277.6 91.3 1280.6 85.0"/><path class="k2" stroke-width="2.6" d="M1281.6 97.6 Q1283.6 92.6 1291.2 87.5"/><path class="k2" stroke-width="5.0" d="M1286.3 146.6 Q1286.0 132.3 1290.4 117.9"/><path class="k2" stroke-width="3.6" d="M1290.4 117.9 Q1289.4 108.4 1286.2 99.0"/><path class="k2" stroke-width="2.6" d="M1286.2 99.0 Q1285.5 94.6 1277.7 90.2"/><path class="k2" stroke-width="2.6" d="M1286.2 99.0 Q1285.3 93.0 1290.2 87.0"/><path class="k2" stroke-width="3.6" d="M1290.4 117.9 Q1299.8 109.6 1302.6 101.3"/><path class="k2" stroke-width="2.6" d="M1302.6 101.3 Q1299.9 95.4 1304.5 89.5"/><path class="k2" stroke-width="2.6" d="M1302.6 101.3 Q1312.4 97.6 1314.9 93.8"/><path class="k2" stroke-width="5.0" d="M1283.6 146.6 Q1288.6 132.9 1297.7 119.2"/><path class="k2" stroke-width="3.6" d="M1297.7 119.2 Q1299.2 109.0 1300.4 98.8"/><path class="k2" stroke-width="2.6" d="M1300.4 98.8 Q1300.3 92.7 1295.6 86.6"/><path class="k2" stroke-width="2.6" d="M1300.4 98.8 Q1304.3 93.6 1307.3 88.3"/><path class="k2" stroke-width="3.6" d="M1297.7 119.2 Q1306.3 112.1 1312.5 105.0"/><path class="k2" stroke-width="2.6" d="M1312.5 105.0 Q1313.4 97.9 1317.1 90.7"/><path class="k2" stroke-width="2.6" d="M1312.5 105.0 Q1317.7 102.6 1326.6 100.2"/>
+<path class="g2" d="M1313.6 152.6 C1312.9 144.3 1310.0 140.2 1310.7 131.9 M1318.3 152.6 C1315.5 143.1 1304.5 138.4 1307.2 128.9 M1324.7 152.6 C1323.7 142.3 1319.3 137.2 1320.4 126.9 M1330.9 152.6 C1334.3 145.0 1348.0 141.2 1344.6 133.6"/>
+<path class="k1" stroke-width="5.0" d="M1377.0 143.3 Q1366.8 124.1 1361.5 104.9"/><path class="k1" stroke-width="3.6" d="M1361.5 104.9 Q1351.2 95.7 1341.3 86.5"/><path class="k1" stroke-width="2.6" d="M1341.3 86.5 Q1330.6 84.5 1323.9 82.5"/><path class="k1" stroke-width="1.9" d="M1323.9 82.5 Q1319.4 84.1 1312.0 85.7"/><path class="k1" stroke-width="1.9" d="M1323.9 82.5 Q1322.8 78.3 1314.6 74.0"/><path class="k1" stroke-width="2.6" d="M1341.3 86.5 Q1339.3 79.1 1333.5 71.6"/><path class="k1" stroke-width="1.9" d="M1333.5 71.6 Q1330.2 68.5 1324.0 65.5"/><path class="k1" stroke-width="1.9" d="M1333.5 71.6 Q1331.4 65.5 1333.8 59.5"/><path class="k1" stroke-width="3.6" d="M1361.5 104.9 Q1364.2 91.9 1359.4 78.9"/><path class="k1" stroke-width="2.6" d="M1359.4 78.9 Q1356.0 71.8 1352.0 64.7"/><path class="k1" stroke-width="1.9" d="M1352.0 64.7 Q1350.3 61.4 1343.4 58.2"/><path class="k1" stroke-width="1.9" d="M1352.0 64.7 Q1348.4 59.3 1350.9 53.9"/><path class="k1" stroke-width="2.6" d="M1359.4 78.9 Q1360.2 71.2 1366.6 63.5"/><path class="k1" stroke-width="1.9" d="M1366.6 63.5 Q1364.0 57.6 1366.9 51.7"/><path class="k1" stroke-width="1.9" d="M1366.6 63.5 Q1370.2 60.2 1374.9 57.0"/><path class="k1" stroke-width="5.0" d="M1378.8 143.3 Q1379.8 123.6 1377.6 103.9"/><path class="k1" stroke-width="3.6" d="M1377.6 103.9 Q1370.3 92.1 1365.5 80.3"/><path class="k1" stroke-width="2.6" d="M1365.5 80.3 Q1358.9 74.0 1351.4 67.7"/><path class="k1" stroke-width="1.9" d="M1351.4 67.7 Q1343.2 66.7 1340.5 65.6"/><path class="k1" stroke-width="1.9" d="M1351.4 67.7 Q1349.7 62.6 1347.2 57.4"/><path class="k1" stroke-width="2.6" d="M1365.5 80.3 Q1367.0 72.1 1366.3 64.0"/><path class="k1" stroke-width="1.9" d="M1366.3 64.0 Q1365.9 58.6 1362.6 53.1"/><path class="k1" stroke-width="1.9" d="M1366.3 64.0 Q1366.3 59.5 1372.2 55.0"/><path class="k1" stroke-width="3.6" d="M1377.6 103.9 Q1383.7 91.9 1390.2 79.8"/><path class="k1" stroke-width="2.6" d="M1390.2 79.8 Q1389.1 70.2 1389.4 60.5"/><path class="k1" stroke-width="1.9" d="M1389.4 60.5 Q1388.0 55.3 1383.4 50.1"/><path class="k1" stroke-width="1.9" d="M1389.4 60.5 Q1394.1 55.0 1393.2 49.5"/><path class="k1" stroke-width="2.6" d="M1390.2 79.8 Q1400.4 74.0 1402.6 68.1"/><path class="k1" stroke-width="1.9" d="M1402.6 68.1 Q1404.6 62.6 1405.4 57.1"/><path class="k1" stroke-width="1.9" d="M1402.6 68.1 Q1409.2 66.0 1412.0 63.9"/><path class="k1" stroke-width="5.0" d="M1380.7 143.3 Q1388.8 125.5 1395.9 107.6"/><path class="k1" stroke-width="3.6" d="M1395.9 107.6 Q1396.3 95.1 1392.3 82.5"/><path class="k1" stroke-width="2.6" d="M1392.3 82.5 Q1386.4 75.2 1382.1 68.0"/><path class="k1" stroke-width="1.9" d="M1382.1 68.0 Q1376.1 65.0 1371.5 62.1"/><path class="k1" stroke-width="1.9" d="M1382.1 68.0 Q1378.7 61.6 1380.9 55.2"/><path class="k1" stroke-width="2.6" d="M1392.3 82.5 Q1398.6 75.3 1397.5 68.1"/><path class="k1" stroke-width="1.9" d="M1397.5 68.1 Q1393.2 62.8 1395.9 57.5"/><path class="k1" stroke-width="1.9" d="M1397.5 68.1 Q1403.8 64.5 1405.9 61.0"/><path class="k1" stroke-width="3.6" d="M1395.9 107.6 Q1407.0 99.6 1417.7 91.6"/><path class="k1" stroke-width="2.6" d="M1417.7 91.6 Q1418.4 82.6 1425.9 73.7"/><path class="k1" stroke-width="1.9" d="M1425.9 73.7 Q1428.5 66.6 1426.3 59.6"/><path class="k1" stroke-width="1.9" d="M1425.9 73.7 Q1430.9 69.5 1434.4 65.4"/><path class="k1" stroke-width="2.6" d="M1417.7 91.6 Q1426.3 89.6 1433.2 87.5"/><path class="k1" stroke-width="1.9" d="M1433.2 87.5 Q1437.0 84.0 1442.4 80.5"/><path class="k1" stroke-width="1.9" d="M1433.2 87.5 Q1440.2 88.4 1443.3 89.3"/>
+<path class="g2" d="M1410.4 149.3 C1407.5 137.0 1395.9 130.8 1398.8 118.5 M1414.0 149.3 C1412.5 132.7 1406.9 124.4 1408.3 107.8 M1421.1 149.3 C1421.1 133.9 1421.3 126.2 1421.3 110.8 M1424.9 149.3 C1425.1 134.2 1425.6 126.6 1425.4 111.5"/>
+<path class="r-front" d="M0 170 L0 156.7 Q0.0 156.7 40.0 153.9 Q80.0 151.2 120.0 148.7 Q160.0 146.2 200.0 147.0 Q240.0 147.8 280.0 151.3 Q320.0 154.8 360.0 154.8 Q400.0 154.8 440.0 154.2 Q480.0 153.7 520.0 150.7 Q560.0 147.7 600.0 148.2 Q640.0 148.8 680.0 152.4 Q720.0 155.9 760.0 155.1 Q800.0 154.3 840.0 153.3 Q880.0 152.3 920.0 150.0 Q960.0 147.7 1000.0 150.5 Q1040.0 153.3 1080.0 155.1 Q1120.0 157.0 1160.0 156.0 Q1200.0 155.1 1240.0 153.5 Q1280.0 151.8 1320.0 150.6 Q1360.0 149.3 1400.0 151.8 T1440.0 154.2 L1440 170 Z"/>
+  </svg>
+  <div class="wrap">
+    <div class="txt">
+      <p class="kicker">Marine robotics · Coral reefs</p>
+      <h1>Anna George</h1>
+      <p class="role">PhD student, Mechanical Engineering · University of Delaware</p>
+      <p class="lede">I develop autonomous surface and underwater vehicles that <em>work together</em> to monitor coral reef health.</p>
+      <div class="links">
+        <a class="main" href="#research">See my research</a>
+        <a href="mailto:georgeam@udel.edu">Email me</a>
+        <!-- More links, for example:
+        <a href="AnnaGeorge_CV.pdf">CV</a>
+        <a href="https://github.com/annamariegeorge">GitHub</a> -->
       </div>
-    </div>
-    <div class="card taped">
-      <!-- Your photo. To swap it later, replace anna.jpg with another picture of the same name. -->
-      <img class="portrait" src="anna.jpg" alt="Anna George smiling outdoors" width="720" height="823">
-      <ul class="facts">
-        <li><b>Now</b><span>PhD student, Mechanical Engineering, University of Delaware</span></li>
-        <li><b>Lab</b><span>Center for Autonomous and Robotic Systems</span></li>
-        <li><b>Advisor</b><span>Dr. Herbert Tanner</span></li>
-        <li><b>Funding</b><span>Helwig Fellowship</span></li>
-        <li><b>Also</b><span>Teaching assistant, Materials Engineering</span></li>
-      </ul>
     </div>
   </div>
 </section>
 
-<section class="band research" id="research">
+<main>
+<section class="sec" id="about">
   <div class="wrap">
-    <div class="head">
-      <div><span class="note">current dives</span><h2>Research</h2></div>
-      <p>Everything here is done with Dr. Herbert Tanner at the Center for Autonomous and Robotic Systems.</p>
+    <h2>About</h2>
+    <div class="body about">
+      <!-- Your photo. To swap it later, replace anna.jpg with another picture of the same name. -->
+      <img class="portrait" src="anna.jpg" alt="Portrait of Anna George" width="720" height="823">
+      <div>
+      <p class="intro">I'm a first-year PhD student in the Center for Autonomous and Robotic Systems at the University of Delaware, advised by Dr. Herbert Tanner. My research looks at autonomous surface and underwater vehicles (ASVs and AUVs), and how a team of them can share the work of monitoring a reef.</p>
+      <p>I earned my B.S. (summa cum laude) and M.S. in Mechanical Engineering, on the Dynamic Systems and Controls track, at the University of Pittsburgh. I'm also a scuba diver, and one of my current projects teaches a robot to guide a diver safely back to the surface. My PhD is supported by the Helwig Fellowship, and I'm a teaching assistant for Materials Engineering.</p>
+      <div class="tags">
+        <span>Coral reef monitoring</span>
+        <span>ASVs and AUVs</span>
+        <span>Heterogeneous robot teams</span>
+        <span>Multi-robot area coverage</span>
+        <span>Underwater human-robot interaction</span>
+      </div>
+      </div>
     </div>
-    <div class="grid3">
-      <article class="card taped proj">
-        <span class="pill y">In progress</span>
+  </div>
+</section>
+
+<section class="sec tb" id="research">
+  <div class="wrap">
+    <h2>Research</h2>
+    <div class="body">
+      <article class="entry">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M10 27c0-6 4-8 4-14"/><path d="M10 15l4-4 4 4"/><circle cx="22" cy="20" r="1.6"/><circle cx="24" cy="13" r="2.2"/><circle class="hl" cx="21" cy="6" r="1.8"/><path d="M4 27h24"/></svg></div>
+        <div>
         <!-- After Florida: put an underwater photo next to index.html (for example aqua-dive.jpg) and remove the comment marks around the next line.
         <img class="shot" src="aqua-dive.jpg" alt="Anna diving with the AQUA2 robot">
         -->
         <h3>AQUA2 robot diver ascent guide</h3>
-        <div class="meta">Fall 2026 to Winter 2027 · with Capt. Michael Birns</div>
-        <p>Teaching the AQUA2 amphibious robot to bring a diver home. It tracks the diver's depth and dive time, and at the end of the dive, or if the diver signals distress, it leads them back to the start while keeping the ascent within safe limits, including a planned safety stop.</p>
-        <p>AQUA2 can't hover, so it talks with motion: circling to hold a stop, climbing steadily to ascend, and checking that the diver is following. A ROS 2 prototype and simulator come first, then pool tests and supervised trials at Blue Grotto, Florida.</p>
+        <div class="meta"><span class="status">In progress</span> · Fall 2026 to Winter 2027 · with Dr. Herbert Tanner and Capt. Michael Birns</div>
+        <p>A robot-diver interaction behavior for the AQUA2 amphibious robot. AQUA2 tracks the diver's depth and dive time, and at the end of the dive, or when the diver signals distress, it leads them back to the start while keeping the ascent within safe limits, including the ascent rate and a planned safety stop.</p>
+        <p>Because AQUA2 can't hover, it communicates through motion alone, circling to hold a stop or climbing steadily to ascend, and checks that the diver is following. A ROS 2 prototype and simulator come first, followed by pool tests and supervised field trials at Blue Grotto, Florida.</p>
+      </div>
       </article>
-      <article class="card taped proj">
-        <span class="pill">Review paper, in preparation</span>
-        <h3>Mothership and passenger robot teams</h3>
-        <div class="meta">Heterogeneous robot hierarchies</div>
-        <p>A review of robot teams where one hub vehicle, the mothership, carries, launches, coordinates or supports smaller passenger robots across air, land and sea.</p>
-        <p>It began as a bibliography assignment for Mobile Robotics and grew into a full review, with drafted sections on control and coordination and on communications.</p>
+      <article class="entry">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M4 18h24l-3 5H7z"/><path d="M11 18v-4h8v4"/><path d="M16 14v-3"/><circle class="hl" cx="7" cy="8" r="2"/><circle cx="26" cy="9" r="2"/><circle cx="16" cy="28" r="1.6"/><path d="M9 9.5l4 3M24 10.5l-4 2.5" stroke-dasharray="1 2.5"/></svg></div>
+        <div>
+        <h3>Mothership and passenger hierarchies in heterogeneous robot teams</h3>
+        <div class="meta"><span class="status">Review paper in preparation</span> · with Dr. Herbert Tanner</div>
+        <p>A review of robot teams in which one hub vehicle, the mothership, carries, launches, coordinates or supports smaller passenger robots across air, land and sea. It began as a bibliography for Mobile Robotics and grew into a full review, with drafted sections on control and coordination and on communications.</p>
+      </div>
       </article>
-      <article class="card taped proj">
-        <span class="pill c">Early stage</span>
-        <h3>Robot teams that elect their leader</h3>
-        <div class="meta">Governance-inspired multi-robot hierarchies</div>
-        <p>What if a robot team organized itself the way people govern? This spinoff borrows ideas like federalism, an elected council leader and separation of powers.</p>
-        <p>Any robot can stand as coordinator, and the team elects one by a score of battery level, sensing quality, proximity and past performance, so it can keep working if its leader is lost. I'm testing how elections hold up as communication gets lossy.</p>
+      <article class="entry">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 32 32"><circle class="hl" cx="16" cy="7" r="3"/><circle cx="6" cy="17" r="2.4"/><circle cx="26" cy="17" r="2.4"/><circle cx="10" cy="27" r="2.4"/><circle cx="22" cy="27" r="2.4"/><path d="M14 9.5l-6 5.5M18 9.5l6 5.5M16 10v7M7 19l2 5.6M25 19l-2 5.6M12.4 27h7.2"/></svg></div>
+        <div>
+        <h3>Governance-inspired multi-robot hierarchies</h3>
+        <div class="meta"><span class="status">Early stage</span> · with Dr. Herbert Tanner</div>
+        <p>A spinoff of the review that borrows ideas from government, such as federalism, an elected council leader and separation of powers, to organize robot teams. Instead of one fixed leader, any robot can stand as coordinator, and the team elects one by a composite score of battery level, sensing quality, proximity and past performance, so it can keep working if its leader is lost. I'm studying how the election holds up as communication becomes lossy.</p>
+      </div>
       </article>
     </div>
   </div>
 </section>
 
-<section class="band" id="projects">
+<section class="sec" id="projects">
   <div class="wrap">
-    <div class="head">
-      <div><span class="note">earlier logbook pages</span><h2>Things I've built</h2></div>
-      <p>Design projects from my time at the University of Pittsburgh.</p>
-    </div>
-    <div class="mini">
+    <h2>Earlier projects</h2>
+    <div class="body pair">
       <article>
         <h3>Zero motion blur camera rig</h3>
         <div class="meta">Senior design, 2024 · sponsored by Carnegie Robotics</div>
-        <p>A rotating rig that keeps a thermal camera locked on passing train wheels, so bearing temperatures can be read without blur. My Arduino program times the turn from train speed, car length and distance to the track.</p>
+        <p>A rotating rig that keeps a thermal camera on passing train wheels so bearing temperatures can be read without blur. My Arduino program times each turn from train speed, car length and distance to the track.</p>
       </article>
       <article>
         <h3>Energy resilience for the 911th Airlift Wing</h3>
         <div class="meta">Innovating for Public Impact, 2025</div>
-        <p>I ran 31 of the team's 78 interviews with military personnel, energy experts and engineers, and we presented a plan for uninterrupted operations to the Wing's leadership.</p>
+        <p>I conducted 31 of the team's 78 interviews with military personnel, energy experts and engineers, and we presented a plan for uninterrupted operations to the Wing's leadership.</p>
       </article>
       <article>
         <h3>Electrode placement for physical therapy</h3>
         <div class="meta">Art of Making, 2022 · 2nd place</div>
-        <p>A template and flexible cuff, under $2 to make, that helps patients place e-stim electrodes right the first time. Shaped by 10 interviews, 21 surveys and 30 user tests.</p>
+        <p>A template and flexible cuff, under $2 to make, that lets patients place e-stim electrodes correctly the first time, shaped by 10 interviews, 21 surveys and 30 user tests.</p>
       </article>
       <article>
         <h3>Automatic pet feeder</h3>
         <div class="meta">Mechatronics, 2025</div>
-        <p>Sensors watch the food and water levels, a valve refills the water bowl, and an LCD with buttons sets the feeding schedule and warns when a reservoir runs low.</p>
+        <p>Sensors track food and water levels, a valve refills the water bowl, and an LCD interface sets the feeding schedule and warns when a reservoir runs low.</p>
       </article>
     </div>
   </div>
 </section>
 
-<section class="band" id="path" style="padding-top:0">
-  <div class="wrap path">
-    <div>
-      <span class="note">how I got here</span>
-      <h2>Education</h2>
-      <ul class="tl">
-        <li><span class="yr">2026 to now</span><strong>PhD, Mechanical Engineering</strong><span>University of Delaware · Helwig Fellowship</span></li>
-        <li><span class="yr">2026</span><strong>M.S., Mechanical Engineering</strong><span>University of Pittsburgh · Dynamic Systems and Controls · Swanson School Deans Scholar</span></li>
-        <li><span class="yr">2025</span><strong>B.S., Mechanical Engineering, summa cum laude</strong><span>University of Pittsburgh · Innovation, Product Design and Entrepreneurship certificate</span></li>
+<section class="sec tg" id="background">
+  <div class="wrap">
+    <h2>Background</h2>
+    <div class="body">
+      <h3 class="sub">Education</h3>
+      <ul class="rows">
+        <li><span class="yr">2026 to now</span><div><strong>PhD, Mechanical Engineering</strong><span class="d">University of Delaware · Helwig Fellowship</span></div></li>
+        <li><span class="yr">2026</span><div><strong>M.S., Mechanical Engineering</strong><span class="d">University of Pittsburgh · Dynamic Systems and Controls · Swanson School Deans Scholar</span></div></li>
+        <li><span class="yr">2025</span><div><strong>B.S., Mechanical Engineering, summa cum laude</strong><span class="d">University of Pittsburgh · Innovation, Product Design and Entrepreneurship certificate</span></div></li>
       </ul>
-      <div class="skills">
-        <span class="note">tools I reach for</span>
-        <div class="chips">
-          <span class="chip">ROS 2</span><span class="chip">Python</span><span class="chip">MATLAB</span><span class="chip">C</span><span class="chip">SolidWorks</span><span class="chip">Arduino</span><span class="chip">Raspberry Pi</span><span class="chip">HTML/CSS</span>
-        </div>
-      </div>
-    </div>
-    <div>
-      <span class="note">where I've worked</span>
-      <h2>Experience</h2>
-      <ul class="tl">
-        <li><span class="yr">2026</span><strong>Teaching assistant, Materials Engineering</strong><span>University of Delaware</span></li>
-        <li><span class="yr">2026</span><strong>Lab assistant, Vibrant Media Lab</strong><span>Built an enclosed viewer for analog 3D photograph slides</span></li>
-        <li><span class="yr">2024</span><strong>R&amp;D engineering intern, Superior Tube (AMETEK)</strong><span>Rebuilt heart valve tube inspection software in Python and designed a motorized auto-leveling stage</span></li>
-        <li><span class="yr">2023</span><strong>Teaching assistant, Statics and Mechanics of Materials 1</strong><span>University of Pittsburgh</span></li>
-        <li><span class="yr">2023</span><strong>Engineering intern, Matthews International</strong><span>Prototype PLC line, printer stand design, and a sand 3D printer nesting program</span></li>
-        <li><span class="yr">2022</span><strong>Engineering intern, PennDOT</strong><span>Roadway condition surveys with ArcGIS</span></li>
+      <h3 class="sub">Experience</h3>
+      <ul class="rows">
+        <li><span class="yr">2026</span><div><strong>Teaching assistant, Materials Engineering</strong><span class="d">University of Delaware</span></div></li>
+        <li><span class="yr">2026</span><div><strong>Lab assistant, Vibrant Media Lab</strong><span class="d">Designed and built an enclosed viewer for analog 3D photograph slides</span></div></li>
+        <li><span class="yr">2024</span><div><strong>R&amp;D engineering intern, Superior Tube (AMETEK)</strong><span class="d">Rebuilt heart valve tube inspection software in Python and designed a motorized auto-leveling stage</span></div></li>
+        <li><span class="yr">2023</span><div><strong>Teaching assistant, Statics and Mechanics of Materials 1</strong><span class="d">University of Pittsburgh</span></div></li>
+        <li><span class="yr">2023</span><div><strong>Engineering intern, Matthews International</strong><span class="d">PLC prototype line, printer stand design, and a nesting program for a sand 3D printer</span></div></li>
+        <li><span class="yr">2022</span><div><strong>Engineering intern, PennDOT</strong><span class="d">Roadway condition surveys with ArcGIS</span></div></li>
       </ul>
+      <h3 class="sub">Skills and certification</h3>
+      <p>ROS 2, Python, MATLAB, C, SolidWorks, Arduino, Raspberry Pi. Engineer in Training, Pennsylvania (2025).</p>
+      <h3 class="sub" style="margin-top:30px">Outside the lab</h3>
+      <p>I dive, read, paint and write, and I like designing and making things, from Cricut projects to 3D prints. I'm also learning German. Earlier I served as president of Phi Sigma Rho and was a drive coach and mentor with FIRST Robotics Team 433, the Firebirds.</p>
     </div>
   </div>
 </section>
 
-<section class="band life" id="life">
+<section class="sec contact" id="contact">
   <div class="wrap">
-    <div class="head">
-      <div><span class="note">off the clock</span><h2>Beyond the lab</h2></div>
+    <h2>Contact</h2>
+    <div class="body">
+      <p>I'm glad to hear from people working on marine robotics, multi-robot systems or robots that work alongside divers.</p>
+      <p><a class="mail" href="mailto:georgeam@udel.edu">georgeam@udel.edu</a></p>
+      <p class="meta">Center for Autonomous and Robotic Systems · University of Delaware · Newark, Delaware</p>
     </div>
-    <div class="grid3">
-      <div class="card"><h3>In the water</h3><p>I'm a scuba diver, with Scuba 1 and 2 under my belt, and I decorated my dive logbook cover with cut vinyl. I'm even drafting my own 7mm wetsuit sewing pattern.</p></div>
-      <div class="card"><h3>Making things</h3><p>Painting, Cricut crafting, 3D printing and creative writing. If it can be designed, cut, printed or sewn, I probably want to try it.</p></div>
-      <div class="card"><h3>Community</h3><p>Graphic designer for the Society of Women Engineers, former president of Phi Sigma Rho, and an alum of FIRST Robotics Team 433, the Firebirds, where I was a drive coach and mentor.</p></div>
-      <div class="card"><h3>Lernen</h3><p>I'm learning German, one conversation at a time.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="band contact" id="contact">
-  <div class="wrap">
-    <span class="note">surface interval</span>
-    <h2>Let's talk reefs and robots</h2>
-    <p>I'm always happy to hear from people working on marine robotics, robot teams or diving with robots.</p>
-    <div class="btns" style="justify-content:center">
-      <a class="btn solid" href="mailto:georgeam@udel.edu">georgeam@udel.edu</a>
-      <!-- Add more links here, for example:
-      <a class="btn solid" href="https://github.com/YOUR-USERNAME">GitHub</a>
-      <a class="btn solid" href="https://www.linkedin.com/in/YOUR-PROFILE">LinkedIn</a>
-      <a class="btn solid" href="AnnaGeorge_CV.pdf">CV (PDF)</a> -->
-    </div>
-    <p class="addr">Center for Autonomous and Robotic Systems · University of Delaware · Newark, Delaware</p>
   </div>
 </section>
 </main>
 
-<footer>© 2026 Anna George</footer>
-
-<script>
-{
-  const nav = document.getElementById('nav');
-  const onScroll = () => nav.classList.toggle('stuck', window.scrollY > 80);
-  window.addEventListener('scroll', onScroll, {passive: true});
-  onScroll();
-}
-</script>
+<footer><div class="wrap">© 2026 Anna George</div></footer>
 </body>
 </html>
